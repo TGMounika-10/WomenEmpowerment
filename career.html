@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>She Rise | Career Portal</title>
+<link rel="stylesheet" href="career.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="glass">
+  <h1>She Rise Career Portal 💼</h1>
+  <p>Build Resume. Find Jobs. Apply Confidently.</p>
+  <button onclick="goDashboard()">Go To Dashboard</button>
+</header>
+
+<!-- RESUME BUILDER -->
+<section class="section glass hidden">
+  <h2>Resume Builder</h2>
+
+  <form id="resumeForm">
+    <input type="text" placeholder="Full Name" id="name" required>
+    <input type="email" placeholder="Email" id="email" required>
+    <input type="text" placeholder="Skills (comma separated)" id="skills" required>
+    <textarea placeholder="Experience" id="experience" required></textarea>
+
+    <button type="submit">Download Resume</button>
+  </form>
+</section>
+
+<!-- JOB FILTER -->
+<section class="section glass hidden">
+  <h2>Find Jobs</h2>
+
+  <select id="jobFilter">
+    <option value="all">All</option>
+    <option value="tech">Tech</option>
+    <option value="design">Design</option>
+    <option value="marketing">Marketing</option>
+  </select>
+
+  <div class="job-container" id="jobContainer"></div>
+</section>
+
+<script src="career.js"></script>
+</body>
+</html>

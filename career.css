@@ -1,0 +1,103 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg,#F8C8DC,#E6CCFF);
+  color:#4B0082;
+}
+
+button{
+    padding: 20px;
+    margin: 2%;
+}
+header{
+  text-align:center;
+  padding:50px 20px;
+  margin: 2%;
+}
+
+.section{
+  padding:50px 10%;
+  margin:40px auto;
+  width:85%;
+  border-radius:20px;
+}
+
+/* Glassmorphism */
+.glass{
+  background: rgba(255,255,255,0.4);
+  backdrop-filter: blur(15px);
+  box-shadow:0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* Resume Form */
+form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+input, textarea, select{
+  padding:12px;
+  border-radius:10px;
+  border:none;
+  outline:none;
+}
+
+button{
+  padding:12px;
+  border:none;
+  border-radius:25px;
+  background:#6A0DAD;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#4B0082;
+}
+
+/* Jobs */
+.job-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  margin-top:20px;
+}
+
+.job-card{
+  padding:20px;
+  border-radius:15px;
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(10px);
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.job-card h3{
+  margin-bottom:10px;
+}
+
+/* Scroll Animation */
+.hidden{
+  opacity:0;
+  transform:translateY(40px);
+  transition:all 0.6s ease;
+}
+
+.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* Mobile */
+@media(max-width:768px){
+  .section{
+    width:95%;
+    padding:30px 20px;
+  }
+}

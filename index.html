@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SheRise+ | Restart. Rebuild. Rise.</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating Shapes -->
+<div class="floating-shapes">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-left">
+    <img src="img/logo.png" alt="logo">
+    <h2>SheRise+</h2>
+  </div>
+
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="career.html">CareerHub</a></li>
+    <li><a href="skillup.html">SkillUp</a></li>
+    <li><a href="coun.html">MindBridge</a></li>
+    <li><a href="login.html">Login</a></li>
+
+  </ul>
+
+  <div class="hamburger" onclick="toggleMenu()">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+
+  <div class="hero-content" data-aos="fade-right">
+    <h1>Restart. Rebuild. Rise.</h1>
+    <p>
+      Empowering women to confidently return to their careers with 
+      the right tools, guidance, and emotional support.
+    </p>
+    <button onclick="startJourney()">Start Your Journey</button>
+  </div>
+
+  <div class="confidence-meter" data-aos="fade-left">
+    <!-- <h3>Confidence Level</h3>
+    <div class="circle">
+      <span id="confidenceValue">75%</span>
+    </div> -->
+
+    <img src="img/imghead.png" alt="" width="550px">
+  </div>
+
+</section>
+
+<!-- CAROUSEL SECTION -->
+<section class="carousel-section">
+  <div class="carousel">
+    <div class="carousel-track">
+      <img src="img/img1.jpg">
+      <img src="img/img2.jpg">
+      <img src="img/img3.jpg">
+
+      <!-- Duplicate images for infinite effect -->
+      <img src="img/img4.jpg">
+      <img src="img/img5.jpg">
+      <img src="img/img1.jpg">
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+
+<section class="about" id="about" data-aos="fade-up">
+  <section class="about-sherise">
+
+  <div class="about-intro">
+    <h1>About SheRise <img src="img/logo.png" alt="" width="50px" height="50px"></h1>
+    <p>
+      She Rise is a women-driven career empowerment platform dedicated to 
+      building confidence, skills, and leadership among women. 
+      We support women in shaping their professional journey with strength and independence.
+    </p>
+
+    <h3 class="tagline">"Empowered Women Empower the World."</h3>
+  </div>
+
+  <!-- Mission & Vision -->
+  <div class="mission-vision">
+    <div class="mv-card">
+      <h2>Our Mission</h2>
+      <p>
+        To create opportunities, mentorship, and career guidance 
+        that help women rise confidently in every industry.
+      </p>
+    </div>
+
+    <div class="mv-card">
+      <h2>Our Vision</h2>
+      <p>
+        To build a world where every woman has equal access 
+        to growth, leadership, and success.
+      </p>
+    </div>
+  </div>
+
+  <!-- Founders -->
+  <h2 class="founder-title">Meet Our Founders ✨</h2>
+
+  <div class="founder-container">
+
+    <div class="founder-card">
+      <img src="img/mouni.jpeg" alt="Mounika T G">
+      <h3>Mounika T G</h3>
+      <p>Founder & Vision Lead</p>
+      <div class="social-icons">
+        <i class="fab fa-linkedin"></i>
+        <i class="fab fa-instagram"></i>
+      </div>
+    </div>
+
+    <div class="founder-card">
+      <img src="img/meena.jpeg" alt="Meenadharshini K S">
+      <h3>Meenadharshini K S</h3>
+      <p>Strategy & Innovation</p>
+      <div class="social-icons">
+        <i class="fab fa-linkedin"></i>
+        <i class="fab fa-instagram"></i>
+      </div>
+    </div>
+
+    <div class="founder-card">
+      <img src="img/jothi.jpeg" alt="NalinaJothi S">
+      <h3>Nalina Jothi S</h3>
+      <p>Operations & Growth</p>
+      <div class="social-icons">
+        <i class="fab fa-linkedin"></i>
+        <i class="fab fa-instagram"></i>
+      </div>
+    </div>
+
+    <div class="founder-card">
+      <img src="img/karthi.jpeg" alt="Karthika K">
+      <h3>Karthika K</h3>
+      <p>Creative Head</p>
+      <div class="social-icons">
+        <i class="fab fa-linkedin"></i>
+        <i class="fab fa-instagram"></i>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Timeline -->
+  <div class="timeline">
+    <h2>Our Journey 🚀</h2>
+    <div class="timeline-item">
+     
+    <div class="timeline-item">
+      <span>2026</span>
+      <p>She Rise was founded with a mission to empower women.</p>
+      <p>Launched Resume Builder & Career Portal.</p>
+    </div>
+    <div class="timeline-item">
+      <span>Future</span>
+      <p>Expanding mentorship and leadership programs globally.</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</section>
+
+
+<footer>
+  © 2026 SheRise+ | Empowering Confidence
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+<script src="script.js"></script>
+</body>
+</html>

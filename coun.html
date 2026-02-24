@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Counselling | SheRise+</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="coun.css">
+</head>
+<body>
+
+<!-- Floating Shapes -->
+<div class="shapes">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">SheRise+</div>
+  <a href="index.html">← Back</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Empowering Women Through Support 💜</h1>
+  <p>Confidential. Compassionate. Professional counselling for women.</p>
+</section>
+
+<!-- COUNSELLING SECTIONS -->
+<section class="service-section">
+
+  <div class="service-card">
+    <img src="img/hj.webp">
+    <h2>Mental Health Counselling</h2>
+    <p>Emotional healing, stress management, confidence building and more.</p>
+    <button onclick="openModal('Mental Health Counselling')">Book Appointment</button>
+  </div>
+
+  <div class="service-card">
+    <img src="img/hg.jpg">
+    <h2>Career Health Counselling</h2>
+    <p>Career restart guidance, leadership mentoring, workplace confidence.</p>
+    <button onclick="openModal('Career Health Counselling')">Book Appointment</button>
+  </div>
+
+</section>
+
+<!-- COUNSELLOR PROFILES -->
+<section class="counsellors">
+  <h1>Meet Our Counsellors 👩‍⚕️</h1>
+  <br><br>
+
+  <div class="profile-container">
+
+    <div class="profile-card">
+      <img src="img/therapy.jpg">
+      <h3>Dr. Ananya Rao</h3>
+      <p>Clinical Psychologist</p>
+    </div>
+
+    <div class="profile-card">
+      <img src="img/therapy.jpg">
+      <h3>Ms. Kavya Menon</h3>
+      <p>Career Mentor</p>
+    </div>
+
+    <div class="profile-card">
+      <img src="img/therapy.jpg">
+      <h3>Dr. Meera Sharma</h3>
+      <p>Emotional Wellness Expert</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <h1>What Women Say 💬</h1>
+
+  <div class="testimonial-slider">
+    <div class="testimonial active">
+      "SheRise helped me regain my confidence and restart my career!"
+    </div>
+    <div class="testimonial">
+      "The counselling sessions changed my mindset completely."
+    </div>
+    <div class="testimonial">
+      "I finally feel strong and independent again."
+    </div>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="appointmentModal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <h2>Book Appointment</h2>
+
+    <form id="appointmentForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Concern" required></textarea>
+      <button type="submit">Send Booking</button>
+    </form>
+  </div>
+</div>
+
+<footer>
+  © 2026 SheRise+ | Empowering Confidence
+</footer>
+
+<script src="coun.js"></script>
+</body>
+</html>

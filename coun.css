@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f3e8ff;
+  color: #8e44ad;
+  overflow-x: hidden;
+}
+
+/* Floating Shapes */
+.shapes span {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  background: rgba(186, 104, 200, 0.3);
+  border-radius: 50%;
+  animation: float 8s infinite ease-in-out;
+}
+
+.shapes span:nth-child(1){ top:10%; left:10%; }
+.shapes span:nth-child(2){ top:50%; left:80%; }
+.shapes span:nth-child(3){ top:80%; left:20%; }
+
+@keyframes float {
+  0%,100%{ transform: translateY(0); }
+  50%{ transform: translateY(-20px); }
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 8%;
+}
+
+.logo {
+  color: #c2185b;
+  font-weight: 600;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  color: #c2185b;
+  margin-bottom: 15px;
+}
+
+/* SERVICE */
+.service-section {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 50px 8%;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  width: 300px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.service-card img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+}
+
+button {
+  margin-top: 15px;
+  padding: 8px 20px;
+  border: none;
+  background: #c2185b;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* PROFILES */
+.counsellors {
+  text-align: center;
+  padding: 60px 8%;
+}
+
+.profile-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.profile-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 220px;
+}
+
+.profile-card img {
+  width: 100%;
+  border-radius: 50%;
+}
+
+/* TESTIMONIAL */
+.testimonials {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.testimonial {
+  display: none;
+  font-size: 18px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.testimonial.active {
+  display: block;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  width: 300px;
+  text-align: center;
+}
+
+.modal input, .modal textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+}
+
+.close {
+  float: right;
+  cursor: pointer;
+  font-size: 20px;
+}
